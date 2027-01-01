@@ -36,7 +36,7 @@ for i,page in enumerate(pages,1):
  if i==1:
   label('OTERIA   ·   BACHELOR 1   ·   2026–2027',682,10,teal,'B');label('Fondamentaux des réseaux   ·   Séances 1 à 8',661,11)
   label('Rapport 4',532,38,navy,'B');label(title,500,22,navy);line(480,teal);y=462
-  label('Khaled Melliti',273,16,body,'B');label('Infrastructure réseau et services Linux',254,11);label('31 décembre 2026',236,11)
+  label('Khaled Melliti',273,16,body,'B');label('Infrastructure réseau et services Linux',254,11);label('31 décembre 2026 et 1er janvier 2027',236,11)
  else:
   label('Rapport 4   ·   La Fabrique de Noël',807);label('Khaled Melliti',807,right=True);line(801,edge)
   line(42,edge);label('OTERIA   ·   B1   ·   Fondamentaux des réseaux',28,8);label(f'{i} sur {len(pages)}',28,8,right=True)
